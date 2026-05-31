@@ -1,0 +1,19 @@
+# Binaries
+claude.exe
+.local/bin/claude.exe
+
+# Session data & history
+.claude/sessions/
+.claude/backups/
+.claude/history.jsonl
+.claude/plugins/
+.claude/projects/
+
+# Sensitive credentials
+.claude.json
+AppData/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
